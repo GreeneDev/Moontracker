@@ -1,6 +1,7 @@
 # Moontracker
+MoonTracker is a program that displays your 3D printer's parameters via a widget or in the system tray.
+For this to work, your printer—running the Klipper firmware—must have the Moonraker API enabled.
 
-Moontracker is a Windows desktop monitor for printer temperatures and print progress from a Moonraker server. It provides independent desktop widgets and system-tray indicators.
 
 ## Run
 
