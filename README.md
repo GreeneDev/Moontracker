@@ -5,12 +5,13 @@ For this to work, your printer running the Klipper firmware must have the Moonra
 1. Support for multi-head 3d printers
 2. Displaying information about the current print: print time, layer, and print percentage.
 3. Display of printer driver temperatures (useful for Snapmaker U1 owners)
-4. Display of temperatures for the nozzle, the print bed, and the printer's interior
+4.  Display of temperatures for the nozzles, the print bed, and the printer interior
+
 
 ## Interface features:
 1. Smooth expanding/collapsing effect
 2. Widgets snap to one another, stay within the screen boundaries, and can be anchored to any part of the screen
-3. Display of temperatures for the nozzles, the print bed, and the printer interior
+
 
 <img width="1038" height="770" alt="image" src="https://github.com/user-attachments/assets/c81e3155-7ec2-4b60-8ff2-34b37e4c0d9d" />
 
