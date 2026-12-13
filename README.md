@@ -12,6 +12,15 @@ For this to work, your printer running the Klipper firmware must have the Moonra
 2. Widgets snap to one another, stay within the screen boundaries, and can be anchored to any part of the screen
 3. Display of temperatures for the nozzles, the print bed, and the printer interior
 
+<img width="1038" height="770" alt="image" src="https://github.com/user-attachments/assets/c81e3155-7ec2-4b60-8ff2-34b37e4c0d9d" />
+
+<img width="545" height="758" alt="image" src="https://github.com/user-attachments/assets/6398245b-2ee3-4c3c-9e0a-6c3426aa8ffd" />
+
+
+<img width="196" height="44" alt="image" src="https://github.com/user-attachments/assets/365f355e-cf56-4e36-b3ce-fd04ebdf6ded" />
+
+
+
 ## Run
 
 1. Install Python with Tkinter enabled.
