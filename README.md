@@ -1,6 +1,8 @@
 # Moontracker
 MoonTracker is a program that displays your 3D printer's parameters via a widget or in the system tray.
 For this to work, your printer running the Klipper firmware must have the Moonraker API enabled.
+##(The program was created using AI)
+
 # Head features
 1. Support for multi-head 3d printers
 2. Displaying information about the current print: print time, layer, and print percentage.
