@@ -45,8 +45,9 @@ python -m pip install -r requirements.txt
 python -m pip install pyinstaller
 python -m PyInstaller --noconfirm --clean --onefile --windowed --name MoonrakerTempMonitor --collect-all pystray --collect-all PIL moonraker_temp_monitor.py
 ```
-Or it’s better to use Auto-py-to-exe it has an interface
+Or it’s better to use Auto-py-to-exe it has an gui
 ```powershell or git bash
 python -m pip install auto-py-to-exe
+python -m auto_py_to_exe
 ```
 The Moonraker project is distributed under GNU GPL-3.0. This application uses the Moonraker API and does not include Moonraker source code; API use alone does not determine this application's license. See the [Moonraker repository](https://github.com/Arksine/moonraker) for its source and license terms.
