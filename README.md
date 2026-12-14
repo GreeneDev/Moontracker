@@ -13,6 +13,7 @@ For this to work, your printer running the Klipper firmware must have the Moonra
 ## Interface features:
 1. Smooth expanding/collapsing effect
 2. Widgets snap to one another, stay within the screen boundaries, and can be anchored to any part of the screen
+3. Triple-clicking the widget opens the program.
 
 
 <img width="1038" height="770" alt="image" src="https://github.com/user-attachments/assets/c81e3155-7ec2-4b60-8ff2-34b37e4c0d9d" />
